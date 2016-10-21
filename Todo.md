@@ -27,4 +27,4 @@ class MyTodos {
 And
 
 - a new `autorun` method will be invoked both when mobx reactive data changed or Meteor.Tracker data changed.
-- you can not update (even in action) `projectTodos`
+- you can not update (even in action) `projectTodos`, but you can invoke Meteor.call in action.
