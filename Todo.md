@@ -7,7 +7,7 @@ Api usage example:
 state = observable({
   selectedProjectId: null
 })
-state.extendMeteorData({
+extendMeteorData(state, {
   projectTodos() {
     return Todos.find({ projectId: this.selectedProjectId })
   }
@@ -26,5 +26,5 @@ class MyTodos {
 
 And
 
-- new `autorun` method will be invoked both when mobx reactive data changed or Meteor.Tracker data changed.
+- a new `autorun` method will be invoked both when mobx reactive data changed or Meteor.Tracker data changed.
 - you can not update (even in action) `projectTodos`
